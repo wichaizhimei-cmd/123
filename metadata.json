@@ -1,0 +1,8 @@
+{
+  "name": "Remix ระบบจัดเก็บคอยสินค้า (CoilStore)",
+  "description": "ระบบจัดการสต็อกคอยสินค้า บันทึกเลขคอย ชื่อสินค้า ตำแหน่งจัดเก็บ ค้นหาตำแหน่ง และนำคอยออก เชื่อมต่อฐานข้อมูล Google Sheets แบบเรียลไทม์",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
